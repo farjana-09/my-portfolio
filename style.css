@@ -10,14 +10,14 @@ html {
 }
 
 body {
-    background-color: #0b1020;
-    color: powderblue;
+    background-color: #030509;
+    color: white;
     font-family: Arial, sans-serif;
 }
 
 header {
     padding: 25px 8%;
-    background-color: #11182b;
+    background-color: #080f17;
 }
 
 nav {
@@ -27,7 +27,7 @@ nav {
 }
 
 .logo {
-    color: #a78bfa;
+    color: #cac9d0;
 }
 
 nav ul {
@@ -42,7 +42,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: #a78bfa;
+    color: #cac9d0;
 }
 
 #home {
@@ -59,8 +59,8 @@ nav ul li a:hover {
 }
 
 .home-content h1 {
-    font-size: 55px;
-    color: #a78bfa;
+    font-size: 36px;
+    color: white;
     margin: 10px 0;
 }
 
@@ -71,8 +71,8 @@ nav ul li a:hover {
 
 .btn {
     display: inline-block;
-    background-color: #8b5cf6;
-    color: white;
+    background-color: #cac9d0;
+    color: #030509;
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 6px;
@@ -80,7 +80,7 @@ nav ul li a:hover {
 }
 
 .btn:hover {
-    background-color: #6d28d9;
+    background-color: #cac9d0;
 }
 
 
@@ -88,7 +88,7 @@ nav ul li a:hover {
 #about {
     min-height: 60vh;
     padding: 100px 10%;
-    background-color: #11182b;
+    background-color: #030509;
 }
 
 .about-content {
@@ -96,8 +96,8 @@ nav ul li a:hover {
 }
 
 .about-content h2 {
-    font-size: 35px;
-    color: #a78bfa;
+    font-size: 34px;
+    color: #cac9d0;
     margin-bottom: 25px;
 }
 
@@ -113,8 +113,8 @@ nav ul li a:hover {
 }
 
 #education h2 {
-    font-size: 35px;
-    color: #a78bfa;
+    font-size: 34px;
+    color: #cac9d0;
     margin-bottom: 30px;
 }
 
@@ -122,7 +122,7 @@ nav ul li a:hover {
     background-color: #11182b;
     padding: 30px;
     border-radius: 10px;
-    border-left: 4px solid #8b5cf6;
+    border-left: 4px solid #cac9d0;
     max-width: 650px;
 }
 
@@ -138,12 +138,12 @@ nav ul li a:hover {
 
 #skills {
     padding: 100px 10%;
-    background-color: #11182b;
+    background-color: #030509;
 }
 
 #skills h2 {
-    font-size: 35px;
-    color: #a78bfa;
+    font-size: 34px;
+    color: #cac9d0;
     margin-bottom: 35px;
 }
 
@@ -154,7 +154,7 @@ nav ul li a:hover {
 }
 
 .skill-card {
-    background-color: #1e293b;
+    background-color: #030509;
     padding: 25px;
     border-radius: 10px;
     flex: 1;
@@ -162,7 +162,7 @@ nav ul li a:hover {
 }
 
 .skill-card h3 {
-    color: powderblue;
+    color: white;
     margin-bottom: 15px;
 }
 
@@ -177,13 +177,13 @@ nav ul li a:hover {
 }
 
 #projects h2 {
-    font-size: 35px;
-    color: #a78bfa;
+    font-size: 34px;
+    color: #cac9d0;
     margin-bottom: 35px;
 }
 
 .project-card {
-    background-color: #11182b;
+    background-color: #030509;
     padding: 25px;
     border-radius: 10px;
     margin-bottom: 20px;
@@ -191,7 +191,7 @@ nav ul li a:hover {
 }
 
 .project-card h3 {
-    color: powderblue;
+    color: white;
     margin-bottom: 15px;
 }
 
@@ -202,17 +202,17 @@ nav ul li a:hover {
 }
 
 .project-card span {
-    color: powderblue;
+    color: white;
 }
 
 #interests {
     padding: 80px 10%;
-    background-color: #11182b;
+    background-color: #030509;
 }
 
 #interests h2 {
-    color: #a78bfa;
-    font-size: 35px;
+    color: #cac9d0;
+    font-size: 34px;
     margin-bottom: 25px;
 }
 
@@ -229,8 +229,8 @@ nav ul li a:hover {
 }
 
 #contact h2 {
-    color: #a78bfa;
-    font-size: 35px;
+    color: #cac9d0;
+    font-size: 34px;
     margin-bottom: 20px;
 }
 
@@ -300,7 +300,7 @@ nav ul li a:hover {
     }
 
     .home-content h1 {
-        font-size: 36px;
+        font-size: 24px;
     }
 
     .home-content h3 {
